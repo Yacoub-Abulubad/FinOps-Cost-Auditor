@@ -1,0 +1,32 @@
+[
+    {
+        "name": "vm_instance",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Unique Virtual Machine Instance name."
+    },
+    {
+        "name": "environment",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Environment in which the VM instance is running."
+    },
+    {
+        "name": "team",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Team responsible for the VM instance."
+    },
+    {
+        "name": "application",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "GCP project associated with the VM instance."
+    },
+    {
+        "name": "cost",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "Cost associated with the VM instance."
+    }
+]
